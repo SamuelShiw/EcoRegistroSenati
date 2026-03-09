@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">EcoRegistro</string>
+
+    <string name="eco_registro">EcoRegistro</string>
+    <string name="control_registro_residuos">Control y registro de residuos</string>
+
+    <string name="dni">DNI</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="iniciar_sesion">Iniciar sesión</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="no_tienes_usuario">¿No tienes usuario?</string>
+    <string name="crear_cuenta">Crear cuenta</string>
+    <string name="registre_sus_datos">Registre sus datos para ingresar a EcoRegistro</string>
+    <string name="nombre_completo">Nombre completo</string>
+    <string name="confirmar_contrasena">Confirmar contraseña</string>
+    <string name="volver">Volver</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+
+    <string name="registro_residuos">Registro de residuos</string>
+    <string name="reporte_jornada">Reporte de jornada</string>
+    <string name="recolector">Recolector:</string>
+    <string name="dni_label">DNI:</string>
+
+    <string name="evidencia_fotografica">Evidencia fotográfica</string>
+    <string name="tomar_foto">Tomar foto</string>
+    <string name="datos_registro">Datos del registro</string>
+    <string name="lugar_institucion">Lugar o institución</string>
+    <string name="fecha_registro">Fecha del registro</string>
+    <string name="tipos_residuos">Tipos de residuos</string>
+    <string name="peso_total_kg">Peso total (kg)</string>
+    <string name="registrar">Registrar</string>
+    <string name="ver_reporte">Ver reporte</string>
+
+    <string name="organicos">Orgánicos</string>
+    <string name="papel_carton">Papel y Cartón</string>
+    <string name="vidrio">Vidrio</string>
+    <string name="metales">Metales</string>
+    <string name="plasticos">Plásticos</string>
+    <string name="tetrapak">Tetrapak</string>
+    <string name="no_reciclables">Resto / No Reciclables</string>
+
+    <string name="seleccionar_fecha">Seleccionar fecha</string>
+    <string name="filtrar_por_lugar">Filtrar por lugar</string>
+    <string name="tipo_residuo">Tipo de residuo</string>
+    <string name="filtrar">Filtrar</string>
+    <string name="limpiar_filtros">Limpiar filtros</string>
+    <string name="descargar_pdf">Descargar PDF</string>
+    <string name="enviar_firebase">Enviar a Firebase</string>
+
+    <string name="foto_residuo">Foto del residuo</string>
+    <string name="foto_registro">Foto del registro</string>
+
+    <string name="usuario_registrado_correctamente">Usuario registrado correctamente</string>
+    <string name="registro_guardado_correctamente">Registro guardado correctamente</string>
+    <string name="sincronizacion_exitosa">Sincronización finalizada</string>
+    <string name="pdf_generado_correctamente">PDF generado correctamente</string>
+    <string name="aceptar">Aceptar</string>
+</resources>

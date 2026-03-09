@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "676927534751",
+    "project_id": "ecoregistro-dd1fe",
+    "storage_bucket": "ecoregistro-dd1fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676927534751:android:b0e114c103f6babcd794aa",
+        "android_client_info": {
+          "package_name": "com.ecoregistro.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBh2v-54nxIvrwlQBK9n6TVxroY5-e0aQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
